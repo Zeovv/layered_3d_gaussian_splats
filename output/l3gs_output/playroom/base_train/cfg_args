@@ -1,0 +1,1 @@
+Namespace(sh_degree=3, source_path='/mnt/d/Sustech/科研/3DGS/layered_3d_gaussian_splats/db/playroom', model_path='/mnt/d/Sustech/科研/3DGS/layered_3d_gaussian_splats/output/l3gs_output/playroom/base_train', images='images', resolution=-1, white_background=False, data_device='cuda', eval=True)
